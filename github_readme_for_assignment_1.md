@@ -58,12 +58,3 @@
 | **Category/Case Variants** | `ORD-1001` had `"gold"`, `ORD-1002` had `"SILVER "`. | Trimmed and title-cased (`"Gold"`, `"Silver"`). | `2` values fixed |
 | **Invalid Ranges** | `ORD-1006` had `qty: -1` and `total_amount: -2450.0`. | Fixed `qty` to `1` and recalculated `total_amount`. | `1` record corrected |
 
-## 5. How to Run
-1. Generate raw and clean JSON files:
-   ```bash
-   python generate_dataset.py
-   ```
-2. Run the MongoDB queries in `mongosh` and save output:
-   ```bash
-   mongosh < mongodb_queries.js > query_outputs.txt
-   ```
